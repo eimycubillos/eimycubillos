@@ -1,3 +1,5 @@
+<div align="center">
+
 # 👋 Hola, soy Eimy Mariana Cubillos
 ### Analista de Datos y Operaciones · Sector asegurador y financiero
 📍 Bogotá, Colombia · 🌎 Español nativo · English B2
@@ -18,7 +20,7 @@ Administradora de Empresas con más de 5 años de experiencia en **análisis de 
 Entre octubre de 2024 y octubre de 2026 trabajé en **Chubb** como Analista Operativa de Datos, en un proyecto regional de cotización de seguros para **9 países de Latinoamérica**: precotizaba cerca de 250 pólizas al mes y validaba los resultados de un modelo de Machine Learning para automatizar la cotización.
 
 - 🔎 Abierta a oportunidades en análisis de datos, operaciones y seguros
-- 🌱 Aprendiendo: **Python** y profundizando **Power BI**
+- 🌱 Profundizando en **Python**, **SQL** y **Power BI**
 - 🎯 Me gusta conectar los datos con decisiones de negocio
 
 ## ⭐ Proyectos destacados
@@ -33,12 +35,12 @@ Entre octubre de 2024 y octubre de 2026 trabajé en **Chubb** como Analista Oper
 **Otros proyectos:** 💼 [dashboard-freelance-market](https://github.com/eimycubillos/dashboard-freelance-market) (294 mil proyectos, 3 plataformas, 7 regiones; Excel + Power BI) · 📈 [dashboard-desempeno-regionales](https://github.com/eimycubillos/dashboard-desempeno-regionales) · 🔁 [tablero-renovaciones-endosos](https://github.com/eimycubillos/tablero-renovaciones-endosos) · 📚 [documentacion-procesos-precotizacion](https://github.com/eimycubillos/documentacion-procesos-precotizacion)
 
 ## 🛠️ Herramientas
-![Excel](https://img.shields.io/badge/Excel-Avanzado-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-Intermedio-F2C811?logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-Intermedio-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Intermedio-4479A1?logo=postgresql&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power%20Query-Intermedio-217346)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Intermedio-34A853?logo=googlesheets&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-Avanzado-217346?v=2&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Intermedio-F2C811?v=2&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Intermedio-3776AB?v=2&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Intermedio-4479A1?v=2&logo=postgresql&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-Intermedio-217346?v=2)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Intermedio-34A853?v=2&logo=googlesheets&logoColor=white)
 
 > 💬 *Los datos cuentan historias; mi trabajo es escucharlas y traducirlas.*
 
@@ -53,7 +55,7 @@ Business Administrator with 5+ years of experience in **data analysis, process a
 From October 2024 to October 2026 I worked at **Chubb** as a Data Operations Analyst on a regional policy-quoting project across **9 Latin American countries**: I pre-quoted around 250 policies a month and validated the results of a Machine Learning model built to automate quoting.
 
 - 🔎 Open to opportunities in data analysis, operations and insurance
-- 🌱 Learning: **Python** and deepening my **Power BI** skills
+- 🌱 Deepening my **Python**, **SQL** and **Power BI** skills
 - 🎯 I like connecting data with business decisions
 
 ## ⭐ Featured projects
@@ -68,12 +70,12 @@ From October 2024 to October 2026 I worked at **Chubb** as a Data Operations Ana
 **More projects:** 💼 [dashboard-freelance-market](https://github.com/eimycubillos/dashboard-freelance-market) (294K projects, 3 platforms, 7 regions; Excel + Power BI) · 📈 [dashboard-desempeno-regionales](https://github.com/eimycubillos/dashboard-desempeno-regionales) · 🔁 [tablero-renovaciones-endosos](https://github.com/eimycubillos/tablero-renovaciones-endosos) · 📚 [documentacion-procesos-precotizacion](https://github.com/eimycubillos/documentacion-procesos-precotizacion)
 
 ## 🛠️ Skills & tools
-![Excel](https://img.shields.io/badge/Excel-Advanced-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-Intermediate-F2C811?logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Intermediate-4479A1?logo=postgresql&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power%20Query-Intermediate-217346)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Intermediate-34A853?logo=googlesheets&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-Advanced-217346?v=2&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Intermediate-F2C811?v=2&logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?v=2&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Intermediate-4479A1?v=2&logo=postgresql&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-Intermediate-217346?v=2)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Intermediate-34A853?v=2&logo=googlesheets&logoColor=white)
 
 > 💬 *Data tells stories; my job is to listen to them and translate them.*
 
