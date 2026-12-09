@@ -34,9 +34,9 @@ Entre octubre de 2024 y octubre de 2026 trabajé en **Chubb** como Analista Oper
 
 ## 🛠️ Herramientas
 ![Excel](https://img.shields.io/badge/Excel-Avanzado-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-B%C3%A1sico-F2C811?logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-B%C3%A1sico-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-B%C3%A1sico-4479A1?logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Intermedio-F2C811?logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Intermedio-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Intermedio-4479A1?logo=postgresql&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power%20Query-Intermedio-217346)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Intermedio-34A853?logo=googlesheets&logoColor=white)
 
@@ -69,9 +69,9 @@ From October 2024 to October 2026 I worked at **Chubb** as a Data Operations Ana
 
 ## 🛠️ Skills & tools
 ![Excel](https://img.shields.io/badge/Excel-Advanced-217346?logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-Basic-F2C811?logo=powerbi&logoColor=black)
-![Python](https://img.shields.io/badge/Python-Basic-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-Basic-4479A1?logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-Intermediate-F2C811?logo=powerbi&logoColor=black)
+![Python](https://img.shields.io/badge/Python-Intermediate-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-Intermediate-4479A1?logo=postgresql&logoColor=white)
 ![Power Query](https://img.shields.io/badge/Power%20Query-Intermediate-217346)
 ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-Intermediate-34A853?logo=googlesheets&logoColor=white)
 
